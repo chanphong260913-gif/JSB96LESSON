@@ -1,0 +1,21 @@
+* {
+    color: white;
+}
+
+body {
+    /* viền trong */
+    padding: 0 10%;
+    /* viền ngoài */
+    margin: 0;
+    background-image: url(https://cdn-media.sforum.vn/storage/app/media/wp-content/uploads/2024/01/hinh-nen-anime-thumb.jpg);
+    background-size: cover;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: column;     
+}
+
+# hết r =F
